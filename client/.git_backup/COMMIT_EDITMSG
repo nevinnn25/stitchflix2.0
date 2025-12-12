@@ -1,0 +1,29 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+# Your branch is ahead of 'origin/master' by 2 commits.
+#   (use "git push" to publish your local commits)
+#
+# Changes to be committed:
+#	modified:   public/index.html
+#	modified:   src/App.js
+#	modified:   src/api.js
+#	new file:   src/assets/hero-banner.png
+#	modified:   src/components/CartItem.js
+#	modified:   src/components/LoginModal.js
+#	modified:   src/components/Navbar.css
+#	modified:   src/components/Navbar.js
+#	new file:   src/components/admin/Admin.css
+#	new file:   src/components/admin/AdminLayout.js
+#	modified:   src/context/ProductContext.js
+#	modified:   src/data/sampleProducts.js
+#	modified:   src/pages/About.js
+#	modified:   src/pages/Home.css
+#	modified:   src/pages/Home.js
+#	new file:   src/pages/admin/AdminDashboard.js
+#	new file:   src/pages/admin/OrderManagement.js
+#	new file:   src/pages/admin/ProductManagement.js
+#	new file:   src/pages/admin/UserManagement.js
+#

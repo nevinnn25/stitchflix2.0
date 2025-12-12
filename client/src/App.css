@@ -1,0 +1,14 @@
+/* You can add global link/button styles if needed */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+main {
+  padding: 20px;
+}
+
+/* Optional: smooth scroll for dropdowns/search */
+* {
+  transition: all 0.3s ease;
+}

@@ -1,0 +1,45 @@
+import React, { useState, useEffect } from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Recommender from "./pages/Recommender";
+import Cart from "./pages/Cart";
+import Profile from "./pages/Profile";
+import sampleProducts from "./data/sampleProducts";
+
+function App() {
+  const [products] = useState(sampleProducts); // all products
+  const [filteredResults, setFilteredResults] = useState(sampleProducts); // filtered products
+  const categories = [...new Set(products.map(p => p.category))];
+
+  // DARK MODE STATE
+  const [darkMode, setDarkMode] = useState(
+    () => localStorage.getItem("darkMode") === "true"
+  );
+
+  // Persist dark mode across reloads
+  useEffect(() => {
+    document.body.className = darkMode ? "dark" : "light";
+    localStorage.setItem("darkMode", darkMode);
+  }, [darkMode]);
+
+  return (
+    <Router>
+      <Navbar
+        products={products}
+        categories={categories}
+        setFilteredResults={setFilteredResults}
+        darkMode={darkMode}
+        setDarkMode={setDarkMode} // <-- pass setDarkMode here
+      />
+      <Routes>
+        <Route path="/" element={<Home filteredResults={filteredResults} />} />
+        <Route path="/recommender" element={<Recommender />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/profile" element={<Profile />} />
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;
